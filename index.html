@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather - погода</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="На головну">
+            <img src="images/photo_5199589856852518021_y-removebg-preview.png" alt="">
+        </a>
+
+        <nav class="nav" aria-label="Головна навігація">
+            <a class="nav-link active" href="index.html">Головна</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <form class="search" id="searchForm" role="search">
+            <input id="cityInput" type="search" placeholder="Пошук міста" autocomplete="off" aria-label="Назва міста">
+            <button type="submit">Пошук</button>
+        </form>
+        <p class="search-message" id="searchMessage" role="status" aria-live="polite"></p>
+
+        <section class="weather-layout" aria-live="polite">
+            <article class="current-card">
+                <div class="current-head">
+                    <div>
+                        <p class="eyebrow" id="dateText">СЬОГОДНІ</p>
+                        <h1 id="cityName">Київ</h1>
+                    </div>
+                </div>
+
+                <div class="temperature-row">
+                    <strong id="temperature">24°</strong>
+                    <div>
+                        <p id="feelsLike">Відчувається як 25°</p>
+                        <p id="highLow">Макс. 26° · Мін. 18°</p>
+                    </div>
+                </div>
+
+                <div class="details-grid">
+                    <div class="detail">
+                        <div><p>Вітер</p><strong id="wind">12 км/год</strong></div>
+                    </div>
+                    <div class="detail">
+                        <div><p>Вологість</p><strong id="humidity">58%</strong></div>
+                    </div>
+                    <div class="detail">
+                        <div><p>Тиск</p><strong id="pressure">1014 гПа</strong></div>
+                    </div>
+                    <div class="detail">
+                        <div><p>Хмарність</p><strong id="clouds">20%</strong></div>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>
