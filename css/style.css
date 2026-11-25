@@ -43,7 +43,6 @@ button, input { font: inherit; }
     max-width: 230px;
     object-fit: contain;
 }
-
 .nav { display: flex; align-items: center; gap: 38px; height: 100%; }
 .nav-link { position: relative; color: #737b8d; font-size: 14px; font-weight: 700; }
 .nav-link.active { color: var(--ink); }
@@ -113,7 +112,17 @@ button, input { font: inherit; }
     background: var(--surface);
     box-shadow: 0 15px 30px rgba(73, 95, 137, 0.09);
 }
-
+.startbtn {
+    height: 44px;
+    border: 0;
+    border-radius: 10px;
+    padding: 0 18px;
+    background: var(--blue);
+    color: #fff;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 800;
+}
 .current-card { min-height: 340px; padding: 28px 40px 24px; }
 .current-head { display: flex; justify-content: space-between; align-items: flex-start; }
 .eyebrow { margin-bottom: 9px; color: #98a1b1; font-size: 11px; font-weight: 800; letter-spacing: 1.4px; }
@@ -136,4 +145,133 @@ button, input { font: inherit; }
 .detail p { color: #9aa2b0; font-size: 11px; }
 .detail strong { display: block; margin-top: 3px; font-size: 13px; }
 
+.game-page {
+    position: relative;
+    z-index: 1;
+    min-height: calc(100vh - 86px);
+    padding: 48px 24px;
+    display: grid;
+    place-items: start center;
+}
+.game-card {
+    width: min(100%, 560px);
+    padding: 48px 40px 42px;
+    border: 1px solid rgba(125, 145, 180, 0.14);
+    border-radius: 28px;
+    background: var(--surface);
+    box-shadow: 0 24px 70px rgba(73, 95, 137, 0.14);
+    text-align: center;
+}
+.game-eyebrow {
+    margin-bottom: 10px;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+.game-card h1 {
+    color: var(--ink);
+    font-size: clamp(28px, 5vw, 38px);
+    letter-spacing: -1.5px;
+}
+.game-description {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 14px;
+}
+.timer {
+    color: var(--blue-deep);
+    font-size: 68px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -4px;
+    font-variant-numeric: tabular-nums;
+}
+.timer-caption {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+}
+.message {
+    min-height: 24px;
+    margin: 0 0 14px;
+    color: var(--blue-deep);
+    font-size: 14px;
+    font-weight: 700;
+}
+.startbtn {
+    min-height: 50px;
+    width: 100%;
+    border: 0;
+    border-radius: 14px;
+    padding: 0 24px;
+    background: var(--blue);
+    color: #fff;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 800;
+    box-shadow: 0 10px 20px rgba(77, 121, 238, .22);
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.startbtn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background: var(--blue-deep);
+    box-shadow: 0 14px 24px rgba(77, 121, 238, .28);
+}
+.startbtn:focus-visible {
+    outline: 3px solid rgba(77, 121, 238, .35);
+    outline-offset: 3px;
+}
+.startbtn:disabled {
+    cursor: default;
+    background: #aab4c8;
+    box-shadow: none;
+}
 
+.forecast-page { padding-top: 48px; }
+.forecast-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    padding: 34px 40px;
+    border: 1px solid rgba(125, 145, 180, 0.12);
+    border-radius: 24px;
+    background: var(--surface);
+    box-shadow: 0 15px 30px rgba(73, 95, 137, 0.09);
+}
+.forecast-heading h1 { font-size: 36px; letter-spacing: -1.5px; }
+.forecast-description { margin-top: 6px; color: var(--muted); font-size: 14px; }
+.forecast-search { width: min(420px, 48%); margin: 0; }
+.forecast-message { margin: 14px 0 0; text-align: left; }
+.forecast-message:empty { display: none; }
+.forecast-section { margin-top: 34px; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 18px; }
+.section-heading .eyebrow { margin-bottom: 5px; }
+.section-heading h2 { font-size: 20px; letter-spacing: -.5px; }
+.forecast-units { color: var(--muted); font-size: 13px; }
+.days-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.day-card {
+    min-height: 260px;
+    padding: 24px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(125, 145, 180, 0.12);
+    border-radius: 20px;
+    background: var(--surface);
+    box-shadow: 0 12px 28px rgba(73, 95, 137, 0.07);
+    text-align: center;
+}
+.day-card.today { border-color: rgba(77, 121, 238, .28); background: linear-gradient(160deg, #fff, #f1f5ff); }
+.day-date { color: var(--muted); font-size: 12px; font-weight: 700; text-transform: capitalize; }
+.day-card h3 { margin-top: 5px; font-size: 16px; text-transform: capitalize; }
+.day-condition { min-height: 38px; margin-top: 12px; color: var(--muted); font-size: 12px; text-transform: capitalize; }
+.day-temperatures { display: flex; align-items: baseline; gap: 12px; margin-top: 8px; }
+.day-high { font-size: 32px; font-weight: 800; letter-spacing: -1.5px; }
+.day-low { color: #929bab; font-size: 18px; font-weight: 600; }
+.day-stats { width: 100%; margin-top: auto; padding-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; border-top: 1px solid #edf0f5; }
+.day-stat span { display: block; color: #9aa2b0; font-size: 10px; }
+.day-stat strong { display: block; margin-top: 3px; font-size: 12px; }
+.forecast-empty { grid-column: 1 / -1; padding: 36px 20px; border-radius: 18px; background: var(--surface); color: var(--muted); text-align: center; }

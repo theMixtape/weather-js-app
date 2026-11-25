@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Розмінуй бомбу — Weather</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="game-body">
+    <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="На головну">
+            <img src="./images/photo_5199589856852518021_y-removebg-preview.png" alt="WeatherFlow">
+        </a>
+        <nav class="nav" aria-label="Головна навігація">
+            <a class="nav-link" href="./index.html">Головна</a>
+            <a class="nav-link" href="./forecast.html">Прогноз на 5 днів</a>
+            <a class="nav-link active" href="game.html">Ігри</a>
+        </nav>
+    </header>
+    <main class="game-page">
+        <section class="game-card" aria-labelledby="gameTitle">
+            <p class="game-eyebrow">МІНІГРА</p>
+            <h1 id="gameTitle">Розмінуй бомбу!</h1>
+            <p class="game-description">Зупини таймер, поки час не вийшов.</p>
+
+            <div class="timer-ring" aria-label="Зворотний відлік">
+                <span class="timer" id="out" aria-live="assertive">5</span>
+                <span class="timer-caption">секунд</span>
+            </div>
+
+            <p class="message" id="message" role="status" aria-live="polite"></p>
+            <button class="startbtn" type="button" id="btn1">Зупинити таймер</button>
+        </section>
+    </main>
+
+    <script src="js/game.js"></script>
+</body>
+
+</html>

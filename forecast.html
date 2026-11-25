@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather - погода</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="На головну">
+            <img src="./images/photo_5199589856852518021_y-removebg-preview.png" alt="WeatherFlow">
+        </a>
+        <nav class="nav" aria-label="Головна навігація">
+            <a class="nav-link" href="./index.html">Головна</a>
+            <a class="nav-link active" href="./forecast.html">Прогноз на 5 днів</a>
+            <a class="nav-link" href="game.html">Ігри</a>
+        </nav>  
+    </header>
+
+    <main class="page forecast-page">
+        <section class="forecast-intro">
+            <div class="forecast-heading">
+                <p class="eyebrow">ПРОГНОЗ НА 5 ДНІВ</p>
+                <h1 id="forecastCity">Київ</h1>
+                <p class="forecast-description">Погода на найближчі дні</p>
+            </div>
+            <form class="search forecast-search" id="searchForm" role="search">
+                <input id="cityInput" type="search" placeholder="Пошук міста" autocomplete="off" aria-label="Назва міста">
+                <button type="submit" id="searchButton">Пошук</button>
+            </form>
+        </section>
+
+        <p class="search-message forecast-message" id="searchMessage" role="status" aria-live="polite"></p>
+
+        <section class="forecast-section" aria-labelledby="forecastTitle">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">НА КОЖЕН ДЕНЬ</p>
+                    <h2 id="forecastTitle">Температура та умови</h2>
+                </div>
+            </div>
+            <div class="days-grid" id="daysGrid" aria-live="polite"></div>
+        </section>
+    </main>
+    <script src="js/forecast.js"></script>
+</body>
+</html>
