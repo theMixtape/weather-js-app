@@ -264,6 +264,12 @@ button, input { font: inherit; }
     box-shadow: 0 12px 28px rgba(73, 95, 137, 0.07);
     text-align: center;
 }
+.day-weather-icon {
+    width: 84px;
+    height: 76px;
+    margin: 14px 0 4px;
+    object-fit: contain;
+}
 .day-card.today { border-color: rgba(77, 121, 238, .28); background: linear-gradient(160deg, #fff, #f1f5ff); }
 .day-date { color: var(--muted); font-size: 12px; font-weight: 700; text-transform: capitalize; }
 .day-card h3 { margin-top: 5px; font-size: 16px; text-transform: capitalize; }

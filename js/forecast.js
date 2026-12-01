@@ -19,6 +19,7 @@ function displayForecast(data) {
                 day: "numeric",
                 month: "long"
             })}</p>
+            <img class="day-weather-icon" src="https://openweathermap.org/img/wn/${item.weather[0].icon}@2x.png" alt="">
             <p class="day-temp">${Math.round(item.main.temp)}°</p>
             <p class="day-desc">${item.weather[0].description}</p>
         </div>
